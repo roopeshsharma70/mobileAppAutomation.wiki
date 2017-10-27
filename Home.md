@@ -17,4 +17,4 @@ The following are the system requirements for iOS devices to start with Appium:
 * Java version 7 or later 
 * Homebrew Node and npm [Download Node JS](https://nodejs.org/en/download/)
 
-For basic understanding of how packages are structured in the code, [please refer](https://github.com/roopeshsharma70/mobileAppAutomation/blob/master/README.md)
+For basic understanding of how packages are structured in the code, [please refer readme doc.](https://github.com/roopeshsharma70/mobileAppAutomation/blob/master/README.md)
